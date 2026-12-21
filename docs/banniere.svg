@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.6" stop-color="#121A30"/>
+      <stop offset="1" stop-color="#1D1A4A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.84" cy="0.3" r="0.55">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="logo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4C7AF7"/>
+      <stop offset="0.5" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#8F5CF6"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4C7AF7"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#020410" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="28" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="27.5" fill="none" stroke="#2B355C" stroke-opacity="0.7"/>
+
+  <!-- logo : play cadré (même style que Fuktot et Kamacro) -->
+  <g transform="translate(90,92) scale(0.609)" filter="url(#drop)">
+    <rect width="256" height="256" rx="54" fill="#1E1B4B"/>
+    <rect x="1.5" y="1.5" width="253" height="253" rx="52.5" fill="none" stroke="#818CF8" stroke-opacity="0.35" stroke-width="3"/>
+    <path d="M54 98 V54 H98 M158 54 H202 V98 M202 158 V202 H158 M98 202 H54 V158" fill="none" stroke="#818CF8" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(106,96) scale(2.65)">
+      <path d="M0 0 L7 12 L0 24 Z" fill="#C7D2FE"/>
+      <path d="M0 0 L21 12 L7 12 Z" fill="#818CF8"/>
+      <path d="M0 24 L21 12 L7 12 Z" fill="#6366F1"/>
+    </g>
+  </g>
+
+  <!-- texte -->
+  <text x="290" y="160" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#F2F4FF">Focus</text>
+  <text x="293" y="208" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" fill="#A9B1CF">Un clic : la vidéo prend tout l'onglet</text>
+
+  <!-- étiquettes -->
+  <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600">
+    <rect x="293" y="238" width="100" height="40" rx="12" fill="#5F5BEA" fill-opacity="0.22" stroke="#5F5BEA" stroke-opacity="0.55"/>
+    <text x="343" y="264" text-anchor="middle" fill="#C3C4FF">1 clic</text>
+    <rect x="405" y="238" width="148" height="40" rx="12" fill="#60A5FA" fill-opacity="0.16" stroke="#60A5FA" stroke-opacity="0.5"/>
+    <text x="479" y="264" text-anchor="middle" fill="#BBD7FD">Tous les sites</text>
+    <rect x="565" y="238" width="140" height="40" rx="12" fill="#8B5CF6" fill-opacity="0.18" stroke="#8B5CF6" stroke-opacity="0.55"/>
+    <text x="635" y="264" text-anchor="middle" fill="#D4C2FC">Zéro réglage</text>
+    <rect x="717" y="238" width="110" height="40" rx="12" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.5"/>
+    <text x="772" y="264" text-anchor="middle" fill="#A7F0D2">~25 Ko</text>
+  </g>
+
+  <!-- navigateur : la vidéo passe en plein cadre -->
+  <g transform="translate(905,78)">
+    <rect width="230" height="170" rx="14" fill="#141A2E" stroke="#2B355C"/>
+    <rect width="230" height="26" rx="14" fill="#1C2238"/>
+    <rect y="13" width="230" height="13" fill="#1C2238"/>
+    <circle cx="16" cy="13" r="4.5" fill="#FF5F57"/>
+    <circle cx="30" cy="13" r="4.5" fill="#FEBC2E"/>
+    <circle cx="44" cy="13" r="4.5" fill="#28C840"/>
+    <rect x="8" y="34" width="214" height="128" rx="6" fill="url(#screen)"/>
+    <path d="M103 76 L103 120 L139 98 Z" fill="#FFFFFF"/>
+    <g fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 60 V46 H34"/>
+      <path d="M196 46 H210 V60"/>
+      <path d="M210 136 V150 H196"/>
+      <path d="M34 150 H20 V136"/>
+    </g>
+    <rect x="184" y="-14" width="46" height="24" rx="8" fill="#6366F1"/>
+    <text x="207" y="3" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">ON</text>
+  </g>
+</svg>
